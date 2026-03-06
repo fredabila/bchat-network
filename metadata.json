@@ -1,0 +1,7 @@
+{
+  "name": "BuzzChat Network Trials",
+  "description": "A real-time multiplayer puzzle and elimination game.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
